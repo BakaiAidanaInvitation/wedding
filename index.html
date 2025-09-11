@@ -72,21 +72,25 @@
     padding: 0;
     }
 
-    body {
-    background-image: url('IMG_20250911_101040.jpg');
-    background-repeat: no-repeat, no-repeat;
-background-position: calc(50% + 50px) top, bottom center;
-    background-size: 350%, 0%;
-    height: 100vh;
+  body {
+ background-image:
+      url('IMG_20250911_101040.jpg'),   /* верхний фон */
+      url('img.png');                   /* нижний фон */
+  background-size: 150% auto, cover;
+  background-repeat: no-repeat, no-repeat;
+  background-position: center top, center center;
+
+  background-attachment: fixed, scroll;
     margin: 0;
+    height: 100vh;
     font-family: 'Bona Nova SC', sans-serif;
     font-size: 10px;
     color: #333;
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    height: 100vh;
-    }
+}
+
 
     .map-link {
     display: inline-block;
