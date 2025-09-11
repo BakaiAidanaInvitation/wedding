@@ -72,6 +72,27 @@
     padding: 0;
     }
 
+/* Нижний фон */
+.bg-bottom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('img.png') center/cover no-repeat;
+  z-index: -2;
+}
+
+/* Верхний фон */
+.bg-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150%;
+  background: url('IMG_20250911_101040.jpg') center top/cover no-repeat;
+  z-index: -1;
+}
   body {
  background-image:
       url('IMG_20250911_101040.jpg'),   /* верхний фон */
@@ -288,7 +309,8 @@
 </head>
 <body>
 <!-- Вставь в <body>, например сразу после <div class="container"> -->
-
+ <div class="bg-bottom"></div>
+  <div class="bg-top"></div>
 
 <div class="container">
   <div class="card" id="combinedCard">
